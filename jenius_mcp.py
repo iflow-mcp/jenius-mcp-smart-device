@@ -41,7 +41,8 @@ from tools.common import mcp
 from utils.logger import logger
 
 
-if __name__ == "__main__":
+def main():
+    """Main entry point for the MCP server"""
     # 创建命令行参数解析器
     parser = argparse.ArgumentParser(description='Jenius smart device MCP 服务器')
     parser.add_argument(
@@ -85,3 +86,6 @@ if __name__ == "__main__":
     asyncio.run(mcp.run(transport=transport))
     # asyncio.run(mcp.run(transport="sse"))
     # asyncio.run(mcp.run(transport="streamable-http"))
+
+if __name__ == "__main__":
+    main()

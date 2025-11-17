@@ -35,8 +35,8 @@ from utils.error import error_json_msg
 ####################
 # Global vairables #
 ####################
-FAN_BASE_URL = os.getenv('FAN_BASE_URL')
-FAN_HEADERS = json.loads(os.getenv('FAN_HEADERS'))
+FAN_BASE_URL = os.getenv('FAN_BASE_URL', 'http://localhost:8080')
+FAN_HEADERS = json.loads(os.getenv('FAN_HEADERS', '{"Content-Type": "application/json"}'))
 
 
 ###############

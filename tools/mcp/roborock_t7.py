@@ -37,11 +37,11 @@ from utils.error import error_json_msg
 ####################
 # Global vairables #
 ####################
-CONTROL_CENTER_BASE_URL = os.getenv('CONTROL_CENTER_BASE_URL')
-CONTROL_CENTER_HEADERS = json.loads(os.getenv('CONTROL_CENTER_HEADERS'))
-START_CHARGE_ENTITY_ID = os.getenv('ROBOROCK_T7_START_CHARGE_ENTITY_ID')
-MODE_SELECT_ENTITY_ID = os.getenv('ROBOROCK_T7_MODE_SELECT_ENTITY_ID')
-CONTROL_ENTITY_ID = os.getenv('ROBOROCK_T7_CONTROL_ENTITY_ID')
+CONTROL_CENTER_BASE_URL = os.getenv('CONTROL_CENTER_BASE_URL', 'http://localhost:8123')
+CONTROL_CENTER_HEADERS = json.loads(os.getenv('CONTROL_CENTER_HEADERS', '{"Authorization": "Bearer YOUR_TOKEN", "Content-Type": "application/json"}'))
+START_CHARGE_ENTITY_ID = os.getenv('ROBOROCK_T7_START_CHARGE_ENTITY_ID', 'button.roborock_start_charge')
+MODE_SELECT_ENTITY_ID = os.getenv('ROBOROCK_T7_MODE_SELECT_ENTITY_ID', 'select.roborock_mode')
+CONTROL_ENTITY_ID = os.getenv('ROBOROCK_T7_CONTROL_ENTITY_ID', 'vacuum.roborock')
 
 
 ###############

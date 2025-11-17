@@ -36,10 +36,10 @@ from utils.error import error_json_msg
 ####################
 # Global vairables #
 ####################
-CONTROL_CENTER_BASE_URL = os.getenv('CONTROL_CENTER_BASE_URL')
-CONTROL_CENTER_HEADERS = json.loads(os.getenv('CONTROL_CENTER_HEADERS'))
-SWITCH_ENTITY_ID = os.getenv('XIAOMI_AIR_PURIFIER_SWITCH_ENTITY_ID')
-MODE_SELECT_ENTITY_ID = os.getenv('XIAOMI_AIR_PURIFIER_MODE_SELECT_ENTITY_ID')
+CONTROL_CENTER_BASE_URL = os.getenv('CONTROL_CENTER_BASE_URL', 'http://localhost:8123')
+CONTROL_CENTER_HEADERS = json.loads(os.getenv('CONTROL_CENTER_HEADERS', '{"Authorization": "Bearer YOUR_TOKEN", "Content-Type": "application/json"}'))
+SWITCH_ENTITY_ID = os.getenv('XIAOMI_AIR_PURIFIER_SWITCH_ENTITY_ID', 'switch.xiaomi_air_purifier')
+MODE_SELECT_ENTITY_ID = os.getenv('XIAOMI_AIR_PURIFIER_MODE_SELECT_ENTITY_ID', 'select.xiaomi_air_purifier_mode')
 
 
 ###############
